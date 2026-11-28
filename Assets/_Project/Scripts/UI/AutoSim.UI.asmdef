@@ -1,0 +1,24 @@
+{
+    "name": "AutoSim.UI",
+    "rootNamespace": "AutoSim.UI",
+    "references": [
+        "AutoSim.Core",
+        "AutoSim.Monetisation",
+        "AutoSim.Missions",
+        "AutoSim.Economy",
+        "AutoSim.Vehicle",
+        "AutoSim.Input",
+        "AutoSim.Passenger",
+        "Unity.InputSystem",
+        "Unity.TextMeshPro"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

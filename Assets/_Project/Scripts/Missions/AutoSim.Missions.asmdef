@@ -1,0 +1,19 @@
+{
+    "name": "AutoSim.Missions",
+    "rootNamespace": "AutoSim.Missions",
+    "references": [
+        "AutoSim.Core",
+        "AutoSim.Passenger",
+        "AutoSim.Economy",
+        "AutoSim.Vehicle"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

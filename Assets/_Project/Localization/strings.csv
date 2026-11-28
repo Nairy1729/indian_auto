@@ -1,0 +1,91 @@
+key,en,hi
+ui_drive,Drive,ड्राइव
+ui_garage,Garage,गैरेज
+ui_settings,Settings,सेटिंग्स
+ui_daily,Daily Summary,दिन का सार
+ui_credits,Credits,श्रेय
+ui_controls,Controls,कंट्रोल
+ui_layout_editing,Editing layout,लेआउट बदल रहे हैं
+ui_layout_idle,Layout locked,लेआउट बंद
+ui_accept,Accept,मानें
+ui_counter15,Counter +15%,+15% माँगें
+ui_counter30,Counter +30%,+30% माँगें
+ui_meter,Insist meter,मीटर पर अड़ें
+ui_decline,Decline,मना करें
+ui_skip,Skip tutorial,ट्यूटोरियल छोड़ें
+ui_photo,Photo,फ़ोटो
+ui_save_photo,Save photo,फ़ोटो सहेजें
+ui_calibrate,Calibrate tilt,टिल्ट कैलिब्रेट
+ui_haptics,Haptics,हैप्टिक्स
+ui_subtitles,Subtitles,सबटाइटल
+ui_colourblind,Colour-blind colours,रंग-भेद सुरक्षित रंग
+ui_english,English,अंग्रेज़ी
+ui_hindi,Hindi,हिन्दी
+weather_clear,Clear,साफ़
+weather_overcast,Overcast,बादल
+weather_rain,Rain,बारिश
+tip_01,Short bursts of the horn move slow traffic aside.,छोटे हॉर्न से धीमी गाड़ियाँ किनारे होती हैं।
+tip_02,A flat fare can beat the meter after dark.,रात में फ्लैट किराया मीटर से बेहतर हो सकता है।
+tip_03,Rating 4 unlocks the station queue.,रेटिंग 4 पर स्टेशन की कतार खुलती है।
+tip_04,Rain loosens the grip. Ease off the throttle.,बारिश में पकड़ ढीली होती है। थ्रॉटल कम रखें।
+tip_05,Drop your own songs in the Music folder.,अपने गाने Music फ़ोल्डर में रखें।
+tip_06,The market vendor takes longer to board.,दुकानदार को बैठने में ज़्यादा समय लगता है।
+tut_accel_title,Accelerate,गति बढ़ाएँ
+tut_accel_body,Press the throttle and pull away.,थ्रॉटल दबाकर आगे बढ़ें।
+tut_brake_title,Brake,ब्रेक
+tut_brake_body,Press the brake and slow down.,ब्रेक दबाकर गति कम करें।
+tut_steer_title,Steer,मोड़ें
+tut_steer_body,Turn left or right.,बाएँ या दाएँ मोड़ें।
+tut_horn_title,Horn,हॉर्न
+tut_horn_body,Sound the horn once.,एक बार हॉर्न बजाएँ।
+tut_cam_title,Camera,कैमरा
+tut_cam_body,Switch the camera.,कैमरा बदलें।
+tut_offer_title,Accept a ride,सवारी लें
+tut_offer_body,Accept the passenger offer.,यात्री का ऑफ़र मानें।
+tut_board_title,Board,बिठाना
+tut_board_body,Wait while the passenger boards.,यात्री के बैठने तक रुकें।
+tut_drop_title,Drop off,उतारें
+tut_drop_body,Reach the drop and finish the fare.,मंज़िल पर पहुँचकर किराया पूरा करें।
+tut_fuel_title,Refuel,ईंधन
+tut_fuel_body,Refuel at a pump.,पम्प पर ईंधन भरें।
+tut_garage_title,Garage,गैरेज
+tut_garage_body,Open the garage.,गैरेज खोलें।
+decal_plain,Plain,सादा
+decal_stripe,Stripe,धारी
+"dlg_hurried_office_greet","Station, quick.","स्टेशन, जल्दी।"
+dlg_hurried_office_mid,Please keep moving.,कृपया चलते रहें।
+dlg_hurried_office_arrive,Here. Thank you.,यहीं। धन्यवाद।
+dlg_hurried_office_complain,This is too slow.,यह बहुत धीमा है।
+"dlg_chatty_uncle_greet","Arre, take the market road.","अरे, बाज़ार वाली सड़क ले लो।"
+dlg_chatty_uncle_mid,Have you eaten?,खाना खाया?
+dlg_chatty_uncle_arrive,Bahut badhiya.,बहुत बढ़िया।
+dlg_chatty_uncle_complain,Horn kam bajao.,हॉर्न कम बजाओ।
+"dlg_elderly_aunty_greet","Slowly, beta.","धीरे, बेटा।"
+dlg_elderly_aunty_mid,The seat is fine.,सीट ठीक है।
+dlg_elderly_aunty_arrive,Ram ram.,राम राम।
+dlg_elderly_aunty_complain,Too many bumps.,बहुत झटके हैं।
+"dlg_college_student_greet","College gate, please.","कॉलेज गेट, प्लीज़।"
+dlg_college_student_mid,Can we hurry?,जल्दी हो सकता है?
+dlg_college_student_arrive,Thanks!,थैंक्स!
+dlg_college_student_complain,This fare is high.,किराया ज़्यादा है।
+"dlg_tourist_greet","The old market, please.","पुराना बाज़ार, प्लीज़।"
+dlg_tourist_mid,What is that building?,वह इमारत क्या है?
+dlg_tourist_arrive,Beautiful. Thank you.,सुंदर। धन्यवाद।
+dlg_tourist_complain,I wanted the scenic road.,मैं सुंदर रास्ता चाहता था।
+dlg_market_vendor_greet,Careful with the bags.,बैगों का खयाल रखना।
+dlg_market_vendor_mid,Do not brake hard.,ज़ोर से ब्रेक मत लगाना।
+dlg_market_vendor_arrive,The bags survived.,बैग बच गए।
+dlg_market_vendor_complain,My bags shifted.,मेरे बैग सरक गए।
+consent_title,Before you drive,चलाने से पहले
+consent_body,AutoSim is offline-first. Ads stay off until you agree.,AutoSim ऑफ़लाइन है। सहमति से पहले विज्ञापन बंद रहते हैं।
+consent_privacy,Privacy policy,गोपनीयता नीति
+consent_analytics,Share anonymous usage,गुमनाम उपयोग साझा करें
+consent_ads,Personalised ads,व्यक्तिगत विज्ञापन
+consent_age,I am 18 or older,मैं 18 वर्ष या अधिक का हूँ
+consent_continue,Continue,आगे बढ़ें
+ui_privacy,Privacy,गोपनीयता
+ui_remove_ads,Remove ads,विज्ञापन हटाएँ
+ui_restore,Restore purchases,खरीदारी बहाल करें
+ui_double_fare,Double fare,किराया दोगुना
+ui_free_fuel,Free fuel,मुफ़्त ईंधन
+ui_skip_repair,Skip repair wait,मरम्मत की प्रतीक्षा छोड़ें

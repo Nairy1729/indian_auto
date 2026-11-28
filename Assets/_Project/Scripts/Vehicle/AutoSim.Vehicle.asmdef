@@ -1,0 +1,16 @@
+{
+    "name": "AutoSim.Vehicle",
+    "rootNamespace": "AutoSim.Vehicle",
+    "references": [
+        "AutoSim.Core"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

@@ -1,0 +1,17 @@
+{
+    "name": "AutoSim.Economy",
+    "rootNamespace": "AutoSim.Economy",
+    "references": [
+        "AutoSim.Core",
+        "AutoSim.Vehicle"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

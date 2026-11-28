@@ -1,0 +1,33 @@
+{
+    "name": "AutoSim.Editor",
+    "rootNamespace": "AutoSim.Editor",
+    "references": [
+        "AutoSim.Core",
+        "AutoSim.Vehicle",
+        "AutoSim.Input",
+        "AutoSim.Camera",
+        "AutoSim.UI",
+        "AutoSim.World",
+        "AutoSim.Traffic",
+        "AutoSim.Pedestrians",
+        "AutoSim.Economy",
+        "AutoSim.Missions",
+        "AutoSim.Passenger",
+        "Unity.Cinemachine",
+        "Unity.InputSystem",
+        "Unity.TextMeshPro",
+        "Unity.RenderPipelines.Core.Runtime",
+        "Unity.RenderPipelines.Universal.Runtime"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

@@ -1,0 +1,18 @@
+{
+    "name": "AutoSim.Passenger",
+    "rootNamespace": "AutoSim.Passenger",
+    "references": [
+        "AutoSim.Core",
+        "AutoSim.Pedestrians",
+        "AutoSim.Vehicle"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
